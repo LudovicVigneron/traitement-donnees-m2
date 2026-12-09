@@ -4,3 +4,15 @@ author: "Ludovic Vigneron"
 ---
 
 En construction...
+
+## 📦 Packages mobilisés
+
+::: {.callout-caution appearance="simple" icon="false"}
+Dans ce chapitre, nous allons utiliser les packages suivants : - `tidyverse` - `patchwork` - `gt` - `ggtext` - `zoo` -`tidyquant` - `lunar` - `car` - `modelsummary` - `lmtest` - `DescTools - moments` - `scales`.
+
+S'ils ne sont pas encore installés sur votre machine, ils sont tous disponibles sur le CRAN et donc peuvent être installé simplement via la fonction **install.packages()**. Nous mobiliserons leurs fonctions soit après un appel général via **library()**, soit par un appel spécifique mobilisant l'opérateur **::** (**nom_du_package::nom_de_la_fonction)**.
+:::
+
+# Obtenir les données
+
+# Mise en forme des données
